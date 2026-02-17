@@ -30,6 +30,7 @@ public class Elementstest {
 		testing.newtab();
 		testing.MouseHover();
 		testing.DoubleClick();
+		driver.close();
 
 	}
 

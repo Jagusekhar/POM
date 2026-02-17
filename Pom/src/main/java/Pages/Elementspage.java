@@ -10,7 +10,6 @@ import org.openqa.selenium.support.ui.Select;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import Tests.Retry;
 
 public class Elementspage {
 	WebDriver driver;
@@ -47,14 +46,12 @@ public class Elementspage {
 	//methods
 	
 
-@Test(retryAnalyzer = Retry.class)
 	public void textbox() {
 
 		driver.findElement(textbox).sendKeys("Jagu");
 
 	}
 
-@Test(retryAnalyzer = Retry.class)
 	public void radiobutton() {
 
 		WebElement radio = driver.findElement(radiobutton);
